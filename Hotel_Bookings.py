@@ -58,7 +58,7 @@ st.write(
 # PATHS
 # ==========================================
 
-DATA_PATH = "E:/ML/hotel_bookings.csv"
+DATA_PATH = "hotel_bookings.csv"
 MODEL_FOLDER = "Models"
 MODEL_PATH = "Models/best_model.pkl"
 
@@ -74,7 +74,7 @@ def load_data():
 
 if not os.path.exists(DATA_PATH):
 
-    st.error("Dataset not found. Please add E:/ML/hotel_bookings.csv inside Dataset folder.")
+    st.error("Dataset not found. Please add hotel_bookings.csv inside Dataset folder.")
     st.stop()
 
 df = load_data()
